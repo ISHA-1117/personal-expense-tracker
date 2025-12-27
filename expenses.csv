@@ -1,0 +1,93 @@
+date,category,amount,description
+2025-01-01,Groceries,45.67,Weekly grocery shopping
+2025-01-02,Transport,15.00,Taxi fare
+2025-01-03,Dining,30.25,Dinner at restaurant
+2025-01-04,Utilities,120.50,Electricity bill
+2025-01-05,Entertainment,60.00,Movie tickets
+2025-01-06,Groceries,50.12,Supermarket shopping
+2025-01-07,Health,25.00,Pharmacy purchase
+2025-01-08,Transport,10.00,Bus fare
+2025-01-09,Dining,22.75,Lunch with friends
+2025-01-10,Utilities,90.00,Water bill
+2025-01-11,Groceries,40.00,Grocery store
+2025-01-12,Transport,18.00,Train ticket
+2025-01-13,Dining,35.00,Dinner out
+2025-01-14,Entertainment,45.00,Concert ticket
+2025-01-15,Groceries,55.00,Weekly groceries
+2025-01-16,Health,30.00,Doctor visit
+2025-01-17,Transport,12.00,Taxi fare
+2025-01-18,Dining,28.00,Cafe lunch
+2025-01-19,Utilities,110.00,Gas bill
+2025-01-20,Groceries,48.00,Supermarket
+2025-01-21,Entertainment,70.00,Theater tickets
+2025-01-22,Transport,14.00,Bus fare
+2025-01-23,Dining,25.00,Dinner
+2025-01-24,Health,20.00,Pharmacy
+2025-01-25,Groceries,52.00,Grocery shopping
+2025-01-26,Utilities,95.00,Electricity bill
+2025-01-27,Transport,16.00,Train ticket
+2025-01-28,Dining,33.00,Lunch
+2025-01-29,Entertainment,55.00,Concert
+2025-01-30,Groceries,47.00,Weekly groceries
+2025-01-31,Health,40.00,Doctor visit
+2025-02-01,Transport,13.00,Taxi
+2025-02-02,Dining,29.00,Dinner
+2025-02-03,Utilities,100.00,Water bill
+2025-02-04,Groceries,49.00,Supermarket
+2025-02-05,Entertainment,65.00,Movie
+2025-02-06,Transport,11.00,Bus fare
+2025-02-07,Dining,27.00,Lunch
+2025-02-08,Health,35.00,Pharmacy
+2025-02-09,Groceries,53.00,Grocery shopping
+2025-02-10,Utilities,105.00,Gas bill
+2025-02-11,Transport,17.00,Train ticket
+2025-02-12,Dining,31.00,Dinner
+2025-02-13,Entertainment,50.00,Concert
+2025-02-14,Groceries,46.00,Weekly groceries
+2025-02-15,Health,38.00,Doctor visit
+2025-02-16,Transport,14.00,Taxi fare
+2025-02-17,Dining,26.00,Cafe lunch
+2025-02-18,Utilities,115.00,Electricity bill
+2025-02-19,Groceries,51.00,Supermarket
+2025-02-20,Entertainment,60.00,Theater tickets
+2025-02-21,Transport,12.00,Bus fare
+2025-02-22,Dining,24.00,Dinner
+2025-02-23,Health,22.00,Pharmacy
+2025-02-24,Groceries,54.00,Grocery shopping
+2025-02-25,Utilities,98.00,Water bill
+2025-02-26,Transport,15.00,Train ticket
+2025-02-27,Dining,32.00,Lunch
+2025-02-28,Entertainment,58.00,Concert
+2025-03-01,Groceries,49.00,Weekly groceries
+2025-03-02,Health,40.00,Doctor visit
+2025-03-03,Transport,13.00,Taxi
+2025-03-04,Dining,28.00,Dinner
+2025-03-05,Utilities,102.00,Gas bill
+2025-03-06,Groceries,50.00,Supermarket
+2025-03-07,Entertainment,62.00,Movie
+2025-03-08,Transport,11.00,Bus fare
+2025-03-09,Dining,27.00,Lunch
+2025-03-10,Health,36.00,Pharmacy
+2025-03-11,Groceries,55.00,Grocery shopping
+2025-03-12,Utilities,108.00,Electricity bill
+2025-03-13,Transport,16.00,Train ticket
+2025-03-14,Dining,30.00,Dinner
+2025-03-15,Entertainment,57.00,Concert
+2025-03-16,Groceries,48.00,Weekly groceries
+2025-03-17,Health,39.00,Doctor visit
+2025-03-18,Transport,14.00,Taxi fare
+2025-03-19,Dining,25.00,Cafe lunch
+2025-03-20,Utilities,112.00,Water bill
+2025-03-21,Groceries,52.00,Supermarket
+2025-03-22,Entertainment,63.00,Theater tickets
+2025-03-23,Transport,13.00,Bus fare
+2025-03-24,Dining,26.00,Dinner
+2025-03-25,Health,23.00,Pharmacy
+2025-03-26,Groceries,54.00,Grocery shopping
+2025-03-27,Utilities,99.00,Gas bill
+2025-03-28,Transport,15.00,Train ticket
+2025-03-29,Dining,31.00,Lunch
+2025-03-30,Entertainment,59.00,Concert
+2025-03-31,Groceries,50.00,Weekly groceries
+2025-12-27,Food,250.0,pizza
+2025-12-27,Food,25,pizza and burger
