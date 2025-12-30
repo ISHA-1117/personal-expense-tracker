@@ -38,3 +38,37 @@ The project combines:
 ---
 
 ## 📂 Project Structure
+
+---
+
+## 📊 Insights Generated
+- Category-wise expense distribution
+- Monthly expense trends
+- Highest spending category
+- Overall spending pattern analysis
+
+---
+
+## 🚀 How to Run the Project
+
+### Backend (Python Analysis)
+1. Navigate to the `backend` folder
+2. Open Jupyter Notebook
+3. Run `expense_tracker.ipynb`
+
+---
+
+### Frontend (React + TypeScript)
+
+```bash
+# Clone the repository
+git clone <YOUR_GIT_URL>
+
+# Navigate to frontend folder
+cd frontend
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
